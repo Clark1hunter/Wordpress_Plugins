@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Demumu</string>
+    <string name="check_in">Check In</string>
+    <string name="settings">Settings</string>
+    <string name="emergency_contact">Emergency Contact</string>
+    <string name="save">Save</string>
+    <string name="reset_data">Reset All Data</string>
+</resources>
